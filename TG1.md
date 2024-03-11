@@ -1,4 +1,4 @@
-*Ideias  Projeto:*
+# Ideias  Projeto:
 Plataforma de Viagem:
 Passagem
 Hospedagem
