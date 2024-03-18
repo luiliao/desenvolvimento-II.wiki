@@ -34,18 +34,24 @@ Usabilidade intuitiva (fácil de entender e usar), relevância das informações
 
 ## Identificar casos de uso de negócio por ator (cumprir metas do usuário)
 Atores:
-Usuário;
-Empresas (companhia aérea, rede de hotéis);
-Locais (empresa de eventos, comércios locais );
+Usuário: Criar conta, pesquisar país/cidade que deseja, selecionar uma opção de passagem e/ou hospedagem;
+Empresas (companhia aérea, rede de hotéis): cadastrar no site, encaminha tabelas de preço e ofertas disponíveis;
+Locais (empresa de eventos, comércios locais ): cadastrar no sistema, encaminhar fotos e informações importantes sobre o local;
 
 
 ## Descrever os casos de uso de forma resumida 
--Usuário 
-O usuário cria uma conta. Usuário pesquisa país/cidade que deseja. Sistema devolve informações gerais do local  (financeiro, melhores custo benefício, top 3 cidades, top 5 pontos turísticos ) e as opções mais vantajosas de passagens aéreas e hospedagem. O usuário seleciona uma opção de passagem e/ou hospedagem. O sistema redireciona o usuário ao site de venda da opção desejada.
--Empresas 
-Empresa se cadastra no site. O sistema faz a verificação e autenticação do cadastro. Empresa encaminha tabelas de preço e ofertas disponíveis. O sistema apresenta ao usuário as opções. 
--Locais
-Donos de eventos e de comércios locais se cadastram no sistema. Os proprietários encaminham fotos e informações importantes sobre o local. O sistema faz a verificação e autenticação dos dados enviados pelos proprietários
+-Usuário
+Criar conta: usuário insere as informações pessoais e sistema verifica e autentica a conta;
+Pesquisar países/cidades que deseja: usuário especifica país/cidade desejada, sistema exibe resultados;
+Selecionar uma opção de passagem e/ou hospedagem: usuário seleciona opção de passagem e/ou hospedagem, usuário informa a data desejada, sistema exibe resultados, usuário seleciona opção, sistema redireciona para o site da opção escolhida.
+-Empresas
+Cadastrar no site: empresa insere as informações relevantes e sistema verifica e autentica a conta;
+Encaminhar tabelas de preços e ofertas disponíveis: empresa envia tabelas de preços e ofertas disponíveis, sistema exibe para o usuário;
+-Locais 
+Cadastrar no sistema: local insere as informações relevantes e sistema verifica e autentica a conta;
+Encaminhar fotos e informações importantes sobre o local: local encaminha fotos e informações importantes sobre o local, sistema exibe resultados para o usuário.
+
+
 
 
 
