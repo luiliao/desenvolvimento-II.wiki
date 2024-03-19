@@ -60,5 +60,7 @@ O usuário acessa a página inicial do sistema.O usuário utiliza a barra de pes
 
  sobre o destino escolhido, incluindo aspectos financeiros, recomendações de custo-benefício, principais cidades dentro do destino, e os cinco pontos turísticos mais famosos. O sistema exibe as informações recuperadas para o usuário.
 
+![WhatsApp Image 2024-03-18 at 12 34 38 PM](https://github.com/luiliao/desenvolvimento-II/assets/142855509/b21eea6c-56d5-4462-9106-31064e64a26a)
+
 ![image](https://github.com/luiliao/desenvolvimento-II/assets/142855509/9bb8b6b0-1f93-4294-a693-e6d598933995)
 
