@@ -13,6 +13,6 @@ O Hotel está ligado à Empresa numa relação recíproca, onde um hotel pode ap
  CatálogosLocais, que sugere um recurso onde os usuários podem consultar diferentes coleções de locais,  para planejar passeios ou descobrir novos destinos. Cada catálogo é uma compilação de Locais, que são descritos com detalhes como endereço e horários de funcionamento na entidade DescriçãoLocais. Isso separa a identificação de um local das suas informações operacionais e descritivas.
 A TabelaVoos, é um repositório de voos disponíveis, com preços e datas, que integra-se ao perfil da empresa ou às opções disponíveis para o usuário.
 
-# Prototipação:
+## Prototipação:
 
 
