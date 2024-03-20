@@ -22,4 +22,4 @@ https://www.figma.com/file/p7LhnwQOX4AqadV95TZv4e/TG2?type=whiteboard&node-id=0%
 Página Inicial: tem objetivo de direcionar o usuário para as demais páginas disponíveis.
 Página de Pesquisa: direciona o usuário para as páginas de hotel, voos, locais de acordo com o país/cidade escolhida;
 Páginas específicas(hotéis, tabela de voo e passeios): apresenta informações do país/cidade de acordo com as especificações do usuário;
-Páginas Generalizadas(hotéis, tabela de voo e passeios): apresenta sugestões generalizadas (sem local específico) para o usuário;
+Páginas Generalizadas(hotéis e tabela de voo): apresenta sugestões generalizadas (sem local específico) para o usuário;
