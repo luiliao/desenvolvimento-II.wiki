@@ -16,3 +16,10 @@ A TabelaVoos, é um repositório de voos disponíveis, com preços e datas, que 
 ## Prototipação:
 
 https://www.figma.com/file/p7LhnwQOX4AqadV95TZv4e/TG2?type=whiteboard&node-id=0%3A1&t=RxsmtajaUayW6EsG-1
+
+## 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
+
+Página Inicial: tem objetivo de direcionar o usuário para as demais páginas disponíveis.
+Página de Pesquisa: direciona o usuário para as páginas de hotel, voos, locais de acordo com o país/cidade escolhida;
+Páginas específicas(hotéis, tabela de voo e passeios): apresenta informações do país/cidade de acordo com as especificações do usuário;
+Páginas Generalizadas(hotéis, tabela de voo e passeios): apresenta sugestões generalizadas (sem local específico) para o usuário;
