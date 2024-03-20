@@ -1,7 +1,6 @@
 # Modelo de Domínio:
 
 ## 1. Realize a modelagem de domínio para o projeto;
-## 2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
 
 ![Captura de tela 2024-03-19 202421](https://github.com/luiliao/desenvolvimento-II/assets/142855509/9cd0ce2e-7680-4f7e-9fdc-b21d85b2820d)
 
