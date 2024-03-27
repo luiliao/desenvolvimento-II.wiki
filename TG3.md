@@ -18,6 +18,43 @@ Este documento fornece uma visão detalhada dos requisitos para o desenvolviment
 ### Segurança
 * Toda utilização requer autenticação do usuário.
 * Para usuários da gerência empresarial, a autenticação deve ser realizada utilizando duplo fator de verificação.
+* A segurança das informações pessoais dos usuários deve ser garantida, utilizando práticas de criptografia e segurança de dados atualizadas
+
+### Usabilidade
+* Cores associadas com formas comuns de daltonismo devem ser evitadas.
+* O sistema deve ser responsivo, garantindo uma boa usabilidade em dispositivos móveis e desktops.
+* A interface do sistema deve ser intuitiva, facilitando a navegação pelos usuários.
+* O sistema deve oferecer suporte a múltiplos idiomas, ampliando sua acessibilidade a usuários globais.
+* O cliente deve poder visualizar e avaliar fotos e informações sobre locais de interesse.
+
+### Confiabilidade
+* Manter o sistema operacional com uma alta taxa de disponibilidade, utilizando técnicas como redundância e balanceamento de carga.
+* Implementar mecanismos para garantir a consistência e a integridade dos dados em todas as operações e transações.
+
+### Desempenho
+* O sistema deve garantir uma alta disponibilidade, visando minimizar o tempo de inatividade. Isso implica na implementação de técnicas de redundância e failover, assegurando que os serviços estejam acessíveis para os usuários a maior parte do tempo.
+
+* O sistema deve ser capaz de suportar um alto volume de acessos simultâneos, garantindo uma performance estável.
+
+### Relatórios
+* Prover funcionalidades para a geração de relatórios detalhados sobre atividades do sistema, desempenho de vendas, análise de usuário, entre outros, suportando a tomada de decisão baseada em dados.
+
+## Requisitos Funcionais 
+* Permitir que usuários registrem-se no sistema, fornecendo informações essenciais como nome, e-mail e senha.
+* Facilitar a recuperação de senha dos usuários por meio de um processo de verificação de e-mail.
+* Disponibilizar uma funcionalidade de pesquisa avançada que permita aos usuários localizar passagens aéreas e hospedagens, utilizando diversos filtros, como destino, data e quantidade de passageiros/quartos.
+* Exibir para os usuários uma relação de passagens aéreas e hospedagens que correspondam aos critérios de busca, incluindo informações detalhadas como preço, disponibilidade, condições e avaliações.
+* Oferecer aos usuários a possibilidade de concluir a reserva de passagens e hospedagens diretamente no sistema, com a confirmação enviada imediatamente por e-mail.
+* Apresentar informações completas sobre as ofertas de viagem, abrangendo fotos, descrições detalhadas, políticas de cancelamento e avaliações de outros usuários.
+* Proporcionar aos usuários a opção de avaliar e comentar sobre suas experiências de viagem, contribuindo para um sistema de avaliação coletiva.
+* Permitir que empresas e locais se cadastrem no sistema, introduzindo informações pertinentes para a promoção de seus serviços.
+* Habilitar as empresas e locais cadastrados a atualizarem e gerenciarem suas ofertas, incluindo preços, disponibilidade, descrições e promoções * especiais.
+* Capacitar empresas e locais a destacarem suas promoções e ofertas especiais dentro do sistema, aumentando a visibilidade dessas oportunidades para os usuários.
+* Disponibilizar uma área administrativa específica para que empresas e locais gerenciem suas ofertas, monitorando reservas e analisando métricas de desempenho relevantes.
+* Fornecer relatórios detalhados e análises para empresas e locais cadastrados, auxiliando-os a compreender o impacto de suas ofertas e a fazer ajustes estratégicos conforme necessário.
+
+![image](https://github.com/luiliao/desenvolvimento-II/assets/142855509/7b5ec5b9-b8ea-4ed0-a9ce-ecdfe289da85)
+
 
 
 
