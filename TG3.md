@@ -53,8 +53,7 @@ Este documento fornece uma visão detalhada dos requisitos para o desenvolviment
 * Disponibilizar uma área administrativa específica para que empresas e locais gerenciem suas ofertas, monitorando reservas e analisando métricas de desempenho relevantes.
 * Fornecer relatórios detalhados e análises para empresas e locais cadastrados, auxiliando-os a compreender o impacto de suas ofertas e a fazer ajustes estratégicos conforme necessário.
 
-![image](https://github.com/luiliao/desenvolvimento-II/assets/142855509/7b5ec5b9-b8ea-4ed0-a9ce-ecdfe289da85)
+## Regras de Negócio
 
-
-
+![image](https://github.com/luiliao/desenvolvimento-II/assets/142855509/a77dd7ce-08ec-4f5b-8e9b-49f50be5381d)
 
