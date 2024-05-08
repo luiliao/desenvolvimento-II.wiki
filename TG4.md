@@ -8,6 +8,6 @@
 ![image](https://github.com/luiliao/desenvolvimento-II/assets/142855509/6a7a380a-6330-4f48-8f07-e894d5ffdf58)
 
 
-## DEscrição de como os padrões foram aplicados
+## Descrição de como os padrões foram aplicados
 
 
