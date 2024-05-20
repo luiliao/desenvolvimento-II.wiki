@@ -24,32 +24,32 @@ Motivo: A InterfaceUsuario precisa fornecer aos usuários informações sobre po
 ***
 5. GerenciadorPassagens -> APIIntegracao
 
-Motivo: O GerenciadorPassagens precisa obter dados atualizados de passagens de companhias aéreas externas. A APIIntegracao facilita essa comunicação com APIs externas, permitindo que o GestorPassagens receba informações atualizadas sobre passagens aéreas.
+Motivo: O GerenciadorPassagens precisa obter dados atualizados de passagens de companhias aéreas externas. A APIIntegracao facilita essa comunicação com APIs externas, permitindo que o GerenciadorPassagens receba informações atualizadas sobre passagens aéreas.
 ***
-6. GerenciadorPassagens -> BaseDados (SGBD)
+6. GerenciadorPassagens -> SGBD
 
-Motivo: O GerenciadorPassagens precisa armazenar e recuperar informações de passagens. O BaseDados (SGBD) fornece os serviços necessários para armazenamento e recuperação de dados, garantindo que as informações sobre passagens sejam persistentes e acessíveis.
+Motivo: O GerenciadorPassagens precisa armazenar e recuperar informações de passagens. O SGBD fornece os serviços necessários para armazenamento e recuperação de dados, garantindo que as informações sobre passagens sejam persistentes e acessíveis.
 ***
 7. GerenciadorHospedagem -> APIIntegracao
 
-Motivo: O GerenciadorHospedagem precisa obter dados atualizados de hospedagem de redes de hotéis externas. A APIIntegracao facilita essa comunicação com APIs externas, permitindo que o GestorHospedagem receba informações atualizadas sobre hospedagem.
+Motivo: O GerenciadorHospedagem precisa obter dados atualizados de hospedagem de redes de hotéis externas. A APIIntegracao facilita essa comunicação com APIs externas, permitindo que o GerenciadorHospedagem receba informações atualizadas sobre hospedagem.
 ***
-8. GerenciadorHospedagem -> BaseDados (SGBD)
+8. GerenciadorHospedagem -> SGBD
 
-Motivo: O GerenciadorHospedagem precisa armazenar e recuperar informações de hospedagem. O BaseDados (SGBD) fornece os serviços necessários para armazenamento e recuperação de dados, garantindo que as informações sobre hospedagem sejam persistentes e acessíveis.
+Motivo: O GerenciadorHospedagem precisa armazenar e recuperar informações de hospedagem. O SGBD fornece os serviços necessários para armazenamento e recuperação de dados, garantindo que as informações sobre hospedagem sejam persistentes e acessíveis.
 ***
-9. GerenciadorEventos -> BaseDados (SGBD)
+9. GerenciadorEventos -> SGBD
 
-Motivo: O GerenciadorEventos precisa armazenar e recuperar informações sobre eventos locais. O BaseDados (SGBD) fornece os serviços necessários para armazenamento e recuperação de dados, garantindo que as informações sobre eventos sejam persistentes e acessíveis.
+Motivo: O GerenciadorEventos precisa armazenar e recuperar informações sobre eventos locais. O SGBD fornece os serviços necessários para armazenamento e recuperação de dados, garantindo que as informações sobre eventos sejam persistentes e acessíveis.
 ***
-10. GerenciadorPontosTuristicos -> BaseDados (SGBD)
+10. GerenciadorPontosTuristicos -> SGBD
 
-Motivo: O GerenciadorPontosTuristicos precisa armazenar e recuperar informações sobre pontos turísticos. O BaseDados (SGBD) fornece os serviços necessários para armazenamento e recuperação de dados, garantindo que as informações sobre pontos turísticos sejam persistentes e acessíveis.
+Motivo: O GerenciadorPontosTuristicos precisa armazenar e recuperar informações sobre pontos turísticos. O SGBD fornece os serviços necessários para armazenamento e recuperação de dados, garantindo que as informações sobre pontos turísticos sejam persistentes e acessíveis.
 ***
 11. APIIntegracao -> Firewall
 
 Motivo: A APIIntegracao precisa de proteção ao comunicar-se com serviços externos. O Firewall fornece segurança para as comunicações, protegendo os dados transmitidos e recebidos de possíveis ameaças.
 ***
-12. BaseDados (SGBD) -> Firewall
+12. SGBD-> Firewall
 
-Motivo: O BaseDados (SGBD) precisa de proteção para garantir que os dados armazenados estejam seguros. O Firewall protege os dados contra acessos não autorizados e outras ameaças de segurança.
+Motivo: O SGBD precisa de proteção para garantir que os dados armazenados estejam seguros. O Firewall protege os dados contra acessos não autorizados e outras ameaças de segurança.
